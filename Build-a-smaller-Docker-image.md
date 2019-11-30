@@ -77,8 +77,8 @@ to copy specific file inot an image
 **Use the multi-stage builds feature**
 
 **Choose the right base image**
--Alpine-based image are very small because they built around musl, libc and busybox. This makes it smaller and more resource efficient than traditional GNU/Linux distributions.
--Debian and CentOS are based on glibc.
+-Alpine-based image are very small because they built around musl, libc and busybox. This makes it smaller and more resource efficient than traditional GNU/Linux distributions. smallest size is around 5MB.
+-Debian and CentOS are based on glibc. these image are abound 100MB+
 
 These two libraries should implement the same interface with the kernel but they have different goals:
 -glibc is the most common and faster;
