@@ -20,6 +20,11 @@ Once you image is built, you can view all the layers created with following comm
 ```
 docker history <image name>
 ```
+or 
+```
+docker images <image> --format "{{.Repository}}:{{.Tag}} {{.Size}}"
+```
+
 This command shows the different layers and their sizes. 
 By adding layers, it keeps all the changes between RUN commands or each statements it increase size of your docker image.
 
@@ -70,4 +75,12 @@ vs
 to copy specific file inot an image
 
 **Use the multi-stage builds feature**
+
+**Choose the right base image**
+-Alpine-based image are very small because they built around musl, libc and busybox. This makes it smaller and more resource efficient than traditional GNU/Linux distributions.
+-Debian and CentOS are based on glibc.
+
+These two libraries should implement the same interface with the kernel but they have different goals:
+-glibc is the most common and faster;
+-musl uses less space and is written with a focus on security.
 
