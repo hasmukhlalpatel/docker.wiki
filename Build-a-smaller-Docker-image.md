@@ -84,3 +84,7 @@ These two libraries should implement the same interface with the kernel but they
 -glibc is the most common and faster;
 -musl uses less space and is written with a focus on security.
 
+
+build Dotnet image
+https://github.com/dotnet/dotnet-docker/tree/master/samples/dotnetapp
+https://github.com/dotnet/dotnet-docker/blob/master/samples/dotnetapp/dotnet-docker-selfcontained.md
